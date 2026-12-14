@@ -19,13 +19,24 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--linen);color:var(--black);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{background:#08090a;color:var(--black);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
 h1,h2,h3{font-weight:400;text-wrap:balance}
 .mono{font-family:var(--mono);font-size:12px;line-height:1.25;text-transform:uppercase}
 .wrap{max-width:1280px;margin:0 auto;padding:0 24px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* photo bands: each section sits on a darkened, softened studio photo that fades into the page */
+.band{position:relative;isolation:isolate;overflow:hidden;padding-bottom:88px;background:#08090a}
+.band::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--bg) center/cover no-repeat}
+.band::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(to bottom,#08090a 0,rgba(8,9,10,0) 12%,rgba(8,9,10,0) 88%,#08090a 100%),rgba(6,7,8,var(--ov,.5))}
+.b1{--bg:url(img/bg-synth.jpg);--ov:.32}
+.b2{--bg:url(img/bg-knobs.jpg);--ov:.38}
+.b3::before,.b3::after{display:none}
+.band .sh h2{color:var(--white)}
+.band .sh .mono{color:#b4b6bc}
 </style>
 </head>
 <body>
@@ -81,6 +92,7 @@ section.blk{padding-top:80px}
 @media (max-width:520px){.cclogo{padding:20px 24px}.cclogo img{height:40px}}
 </style>
 <main>
+<div class="band b1">
 <section class="blk wrap" id="accolades">
   <div class="sh"><h2>Accolades</h2></div>
   <div class="acc">
@@ -88,6 +100,7 @@ section.blk{padding-top:80px}
     <div class="num">1M+</div>
   </div>
 </section>
+</div>
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
@@ -108,6 +121,7 @@ section.blk{padding-top:80px}
 @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.grid{grid-template-columns:1fr}.card{aspect-ratio:1/1}}
 </style>
+<div class="band b2">
 <section class="blk wrap" id="work">
   <div class="sh"><h2>Worked on</h2></div>
   <div class="grid">
@@ -148,6 +162,7 @@ section.blk{padding-top:80px}
     <img src="img/creditcrate.png" alt="CreditCrate"><span class="go" aria-hidden="true">↗</span>
   </a>
 </section>
+</div>
 
 <style>
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -159,11 +174,12 @@ section.blk{padding-top:80px}
 .cc.dark{background:var(--charcoal);color:var(--white)}
 @media (max-width:760px){.contact{grid-template-columns:1fr}.cc{min-height:220px;gap:40px;padding:24px}}
 .mail{margin-top:24px;font-size:14px}
-.mail a{display:inline-block;padding:4px 0;border-bottom:1px solid currentColor}
+.mail a{color:var(--white);display:inline-block;padding:4px 0;border-bottom:1px solid currentColor}
 .mail a:hover{opacity:.6}
 footer{padding:80px 0 56px}
-footer .wrap{display:flex;justify-content:space-between;color:#666}
+footer .wrap{display:flex;justify-content:space-between;color:#8c8f98}
 </style>
+<div class="band b3">
 <section class="blk wrap" id="contact">
   <div class="sh"><h2>Contact</h2></div>
   <div class="contact">
@@ -180,6 +196,7 @@ footer .wrap{display:flex;justify-content:space-between;color:#666}
   </div>
   <p class="mail mono"><a href="mailto:foreigndrip66@gmail.com">foreigndrip66@gmail.com <span aria-hidden="true">→</span></a></p>
 </section>
+</div>
 </main>
 
 <footer><div class="wrap mono"><span>/// Foreign Drip</span><span>2026</span></div></footer>
