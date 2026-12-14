@@ -3,5 +3,5 @@ services:
     build: .
     container_name: foreigndrip
     restart: unless-stopped
-     ports:
+    ports:
        - "8088:80"
