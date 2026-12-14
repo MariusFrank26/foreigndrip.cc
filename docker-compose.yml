@@ -3,5 +3,14 @@ services:
     build: .
     container_name: foreigndrip
     restart: unless-stopped
-    ports:
-       - "8088:80"
+    # Ohne Tunnel im selben Stack: Zeile unten aktivieren und im Tunnel auf http://SERVER-IP:8088 zeigen
+    # ports:
+    #   - "8088:80"
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: foreigndrip-tunnel
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=${TUNNEL_TOKEN}
