@@ -93,6 +93,7 @@ section.blk{padding-top:80px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .card{position:relative;display:block;aspect-ratio:1/1.15;border-radius:24px;overflow:hidden;color:var(--white);isolation:isolate;background:#111;transition:transform .25s}
 .card:hover{transform:translateY(-4px)}
+.card:not(.dk)::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,0) 50%),linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,0) 30%)}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
 .card .tt{position:absolute;left:24px;top:24px;right:72px;font-family:var(--display);font-weight:400;font-size:28px;line-height:1.15;letter-spacing:.015em;text-transform:uppercase;overflow-wrap:anywhere}
 .card .go{position:absolute;right:20px;top:20px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(0,0,0,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:grid;place-items:center;font-size:16px;transition:background .15s,color .15s}
@@ -118,6 +119,14 @@ section.blk{padding-top:80px}
       <img src="img/sincerely.jpg" alt="" loading="lazy"><div class="tt">SINCERELY WITH LOVE...</div><span class="go" aria-hidden="true">↗</span>
       <div class="ar mono"><span>Twelve<br>Worked on all tracks</span><span>2026</span></div>
     </a>
+    <a class="card" href="https://open.spotify.com/track/461VlRZWb85Z8zSDGvINlE" target="_blank" rel="noopener" aria-label="SKYFALL Vol. 1 on Spotify">
+      <img src="img/skyfall.jpg" alt="" loading="lazy"><div class="tt">SKYFALL, VOL. 1</div><span class="go" aria-hidden="true">↗</span>
+      <div class="ar mono"><span>Anfa Rose<br>Worked on Track Nr. 3</span><span>2026</span></div>
+    </a>
+    <a class="card dk" href="https://open.spotify.com/track/5w8z0KCjcneSgqgx40jjkM" target="_blank" rel="noopener" aria-label="HOW TO DIE on Spotify">
+      <img src="img/howtodie.jpg" alt="" loading="lazy"><div class="tt">HOW TO DIE</div><span class="go" aria-hidden="true">↗</span>
+      <div class="ar mono"><span>Uche<br>Worked on Track Nr. 12</span><span>2025</span></div>
+    </a>
     <a class="card" href="https://open.spotify.com/track/4w7xWmgqRxGKgAiSXehQ4E" target="_blank" rel="noopener" aria-label="Jiggy in Berlin on Spotify">
       <img src="img/c7.jpg" alt="" loading="lazy"><div class="tt">Jiggy in Berlin</div><span class="go" aria-hidden="true">↗</span>
       <div class="ar mono"><span>Saliou<br>Worked on Track Nr. 9</span><span>2024</span></div>
@@ -125,6 +134,14 @@ section.blk{padding-top:80px}
     <a class="card" href="https://open.spotify.com/album/3dW70AYuaeZVJkwmfiQl6i" target="_blank" rel="noopener" aria-label="TRAUM on Spotify">
       <img src="img/traum.jpg" alt="" loading="lazy"><div class="tt">TRAUM</div><span class="go" aria-hidden="true">↗</span>
       <div class="ar mono"><span>LIZ<br>Worked on this single</span><span>2023</span></div>
+    </a>
+    <a class="card" href="https://open.spotify.com/track/0PZzEGD1tsaNsgN2EU9t8h" target="_blank" rel="noopener" aria-label="Am I Toxic? on Spotify">
+      <img src="img/toxic.jpg" alt="" loading="lazy"><div class="tt">AM I TOXIC?</div><span class="go" aria-hidden="true">↗</span>
+      <div class="ar mono"><span>Joe Maynor<br>Worked on Track Nr. 1</span><span>2023</span></div>
+    </a>
+    <a class="card" href="https://open.spotify.com/track/3bBzK9GeRqYpfn04YJYrqq" target="_blank" rel="noopener" aria-label="GHOSTS on Spotify">
+      <img src="img/ghosts.jpg" alt="" loading="lazy"><div class="tt">GHOSTS</div><span class="go" aria-hidden="true">↗</span>
+      <div class="ar mono"><span>TINEZ<br>Worked on this single</span><span>2021</span></div>
     </a>
   </div>
   <a class="cclogo" href="https://creditcrate.app" target="_blank" rel="noopener" aria-label="CreditCrate">
